@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#fafafa">
-  <meta name="description" content="Jackson Trader and John Karas — computer science majors at Purdue University Northwest.">
+  <meta name="description" content="Johnkson Karader Portfolio">
   <title>Jackson Trader &amp; John Karas — Computer Science</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -104,6 +104,17 @@
       padding: 22px 28px;
       animation: nav-in .9s var(--ease) both;
     }
+
+    .site-brand {
+      grid-column: 1;
+      color: #000;
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: -.03em;
+      white-space: nowrap;
+    }
+
+    :root[data-theme="dark"] .site-brand { color: #fff; }
 
     .nav-links {
       grid-column: 2;
@@ -545,8 +556,11 @@
         padding: 14px 12px;
       }
 
+      .site-brand { grid-column: 1; grid-row: 1; }
+
       .nav-links {
-        grid-column: 1;
+        grid-column: 1 / -1;
+        grid-row: 2;
         flex-wrap: wrap;
         justify-content: flex-start;
         gap: 0;
@@ -575,6 +589,7 @@
   <a class="skip-link" href="#about">Skip to content</a>
 
   <header class="site-header">
+    <a class="site-brand" href="#top">Johnkson Karader</a>
     <nav class="nav-links" aria-label="Sections">
       <a href="#about">About</a>
       <a href="#work">Work</a>
